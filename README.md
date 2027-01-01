@@ -27,6 +27,8 @@ npm test
 
 See [ROADMAP.md](ROADMAP.md) for milestones, [CONTRIBUTING.md](CONTRIBUTING.md) for contribution steps and [SECURITY.md](SECURITY.md) for reporting vulnerabilities.
 
+The contributor guide includes the local CI test matrix and commands for running one test file.
+
 ## Join development
 
 Browse [good first issues](https://github.com/narsimhavenky05/snarCloud/labels/good%20first%20issue) or [help wanted](https://github.com/narsimhavenky05/snarCloud/labels/help%20wanted). Documentation, tests, accessibility, design proposals and bounded implementations are welcome. Please discuss major architectural changes before coding.
