@@ -12,3 +12,5 @@
 - Advanced: architecture proposals, scalability, security and integration design.
 
 No credentials, copied proprietary code, spam PRs, or changes solely to inflate activity. You must understand and be able to explain contributed code, including AI-assisted code. Keep discussions professional and inclusive. Report vulnerabilities privately as described in SECURITY.md.
+
+Maintainers can use the [community PR review guide](docs/reviewing-community-pr.md) when CI jobs disagree.
