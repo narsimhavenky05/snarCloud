@@ -14,6 +14,13 @@ cd snarCloud
 npm test
 ```
 
+The planner convergence example demonstrates a second pass after a provider reports a created
+resource:
+
+```sh
+node examples/convergence.mjs
+```
+
 ## Roadmap
 
 - [ ] Resource manifests
