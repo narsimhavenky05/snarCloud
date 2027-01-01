@@ -14,6 +14,27 @@ cd snarCloud
 npm test
 ```
 
+## Try the planner
+
+After `npm test`, run this from the repository root. It needs no dependencies, credentials or network access.
+
+```sh
+node --input-type=module -e "
+import { planResources } from './src/core.mjs';
+const desired = [{ id: 'web', size: 'small' }, { id: 'db' }];
+const actual = [{ id: 'web', size: 'large' }];
+console.log(planResources(desired, actual));
+"
+```
+
+Output:
+
+```text
+[ { action: 'create', id: 'db' } ]
+```
+
+`db` is only in the desired list, so the planner proposes `create`. `web` is in both lists, so it produces no action. The planner compares IDs only, so the different `size` is ignored.
+
 ## Roadmap
 
 - [ ] Resource manifests
